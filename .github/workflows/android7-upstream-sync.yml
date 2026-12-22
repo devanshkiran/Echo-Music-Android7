@@ -79,7 +79,7 @@ jobs:
           ./gradlew "$TASK" --no-daemon
 
       - name: Upload Android 7+ APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Echo-Music-Android7-APK
           path: app/build/outputs/apk/**/*.apk
