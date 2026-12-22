@@ -1,0 +1,85 @@
+name: Echo Music Android 7 (API 24+) Build
+
+on:
+  push:
+    branches:
+      - android7-compat
+      - main
+  schedule:
+    # Weekly check for new EchoMusicApp/Echo-Music updates (Sundays 04:00 UTC)
+    - cron: "0 4 * * 0"
+  workflow_dispatch:
+    inputs:
+      variant:
+        description: "Gradle APK variant to build"
+        required: false
+        default: "universalFossDebug"
+        type: choice
+        options:
+          - universalFossDebug
+          - arm64FossDebug
+          - armeabiFossDebug
+          - universalFossRelease
+
+permissions:
+  contents: read
+
+jobs:
+  build-android7:
+    name: Build Android 7+ APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: "21"
+          distribution: "temurin"
+          cache: gradle
+
+      - name: Ensure Android 7 (minSdk 24) Patches
+        run: |
+          # Lower minSdk 26 -> 24 across all Gradle modules
+          find . -name "build.gradle.kts" -exec sed -i 's/minSdk *= *26/minSdk = 24/g' {} +
+          # Lower Rust API target
+          sed -i 's/API=26/API=24/g' rust/build_android.sh || true
+          # Move API 26 adaptive icons to mipmap-anydpi-v26 if present
+          mkdir -p app/src/main/res/mipmap-anydpi-v26
+          for f in app/src/main/res/mipmap-anydpi/*.xml; do
+            [ -f "$f" ] || continue
+            if grep -q "<adaptive-icon" "$f"; then
+              mv "$f" app/src/main/res/mipmap-anydpi-v26/
+            fi
+          done
+
+      - name: Setup Debug Keystore
+        run: |
+          mkdir -p "$HOME/.android"
+          if [ ! -f "$HOME/.android/debug.keystore" ]; then
+            keytool -genkeypair \
+              -keystore "$HOME/.android/debug.keystore" \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -dname "CN=Android Debug,O=Android,C=US" \
+              -keyalg RSA \
+              -validity 10000
+          fi
+
+      - name: Build Android 7+ APK
+        run: |
+          chmod +x gradlew
+          VARIANT="${{ github.event.inputs.variant || 'universalFossDebug' }}"
+          TASK="assemble$(echo "${VARIANT:0:1}" | tr '[:lower:]' '[:upper:]')${VARIANT:1}"
+          ./gradlew "$TASK" --no-daemon
+
+      - name: Upload Android 7+ APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Echo-Music-Android7-APK
+          path: app/build/outputs/apk/**/*.apk
