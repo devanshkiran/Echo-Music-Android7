@@ -1489,23 +1489,8 @@ private fun MiniPlayerControls(
         label = "cookieIndent",
       )
 
-    val infiniteTransition =
-      androidx.compose.animation.core.rememberInfiniteTransition(label = "rotation")
-    val rotation by
-      infiniteTransition.animateFloat(
-        initialValue = 0f,
-        targetValue = 360f,
-        animationSpec =
-          androidx.compose.animation.core.infiniteRepeatable(
-            animation =
-              androidx.compose.animation.core.tween(
-                8000,
-                easing = androidx.compose.animation.core.LinearEasing,
-              ),
-            repeatMode = androidx.compose.animation.core.RepeatMode.Restart,
-          ),
-        label = "rotation",
-      )
+    // Lite (Mali-400 MP): remove always-on infinite rotation that runs even when paused
+    val rotation = 0f
 
     val isNothing = MaterialTheme.isNothingTheme
     Box(

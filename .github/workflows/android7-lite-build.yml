@@ -1,0 +1,53 @@
+name: Echo Music Lite (SM-T285 Android 7 armeabi-v7a Release)
+
+on:
+  push:
+    branches:
+      - android7-lite
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-lite:
+    name: Build Lite Release APK (armeabi-v7a, R8)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: "21"
+          distribution: "temurin"
+          cache: gradle
+
+      - name: Setup Debug Signing Keystore
+        run: |
+          mkdir -p "$HOME/.android"
+          if [ ! -f "$HOME/.android/debug.keystore" ]; then
+            keytool -genkeypair \
+              -keystore "$HOME/.android/debug.keystore" \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -dname "CN=Android Debug,O=Android,C=US" \
+              -keyalg RSA \
+              -validity 10000
+          fi
+
+      - name: Build armeabiFossRelease APK (R8 Minified)
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleArmeabiFossRelease --no-daemon
+
+      - name: Upload Lite Release APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Echo-Music-Lite-SM-T285-APK
+          path: app/build/outputs/apk/**/*.apk

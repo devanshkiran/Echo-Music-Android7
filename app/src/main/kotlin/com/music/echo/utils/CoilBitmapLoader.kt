@@ -50,7 +50,7 @@ class CoilBitmapLoader(
    * thumbnail) and asks for the biggest one, so keeping this above the largest common request
    * avoids a re-fetch for smaller surfaces.
    */
-  private val targetSize = 1024
+  private val targetSize = 320
 
   /**
    * A stuck request would leave Android Auto and the cluster on the app icon, so fail after a
@@ -60,7 +60,7 @@ class CoilBitmapLoader(
 
   /** Decoded covers by source URL; a handful of 1024px covers (~4 MB each). */
   private val bitmapCache =
-    object : LruCache<String, Bitmap>(32 * 1024 * 1024) {
+    object : LruCache<String, Bitmap>(4 * 1024 * 1024) {
       override fun sizeOf(key: String, value: Bitmap): Int = value.allocationByteCount
     }
 

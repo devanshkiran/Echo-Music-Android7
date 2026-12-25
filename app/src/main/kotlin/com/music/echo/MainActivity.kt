@@ -1427,7 +1427,7 @@ class MainActivity : ComponentActivity() {
         val expandPlayer =
           remember(playerBottomSheetState) { { playerBottomSheetState.expandSoft() } }
         val (lanSyncEnabled) =
-          rememberPreference(echo.music.iad1tya.constants.LanSyncEnabledKey, defaultValue = true)
+          rememberPreference(echo.music.iad1tya.constants.LanSyncEnabledKey, defaultValue = false)
         val lanSyncManager =
           remember(context) { echo.music.iad1tya.lansync.LanSyncManager.getInstance(context) }
         LaunchedEffect(playerConnection) {
@@ -1520,30 +1520,9 @@ class MainActivity : ComponentActivity() {
                         }
                       }
                       IconButton(onClick = { showSettingDialoge = true }) {
-                        val profileRingTransition =
-                          rememberInfiniteTransition(label = "TopBarProfileRing")
-                        val profileRingAngle by
-                          profileRingTransition.animateFloat(
-                            initialValue = 0f,
-                            targetValue = 360f,
-                            animationSpec =
-                              infiniteRepeatable(
-                                animation = tween(12000, easing = LinearEasing),
-                                repeatMode = RepeatMode.Restart,
-                              ),
-                            label = "profileRingAngle",
-                          )
-                        val profileRingAlpha by
-                          profileRingTransition.animateFloat(
-                            initialValue = 0.65f,
-                            targetValue = 1f,
-                            animationSpec =
-                              infiniteRepeatable(
-                                animation = tween(2400, easing = FastOutSlowInEasing),
-                                repeatMode = RepeatMode.Reverse,
-                              ),
-                            label = "profileRingAlpha",
-                          )
+                        // Lite (Mali-400 MP): static profile ring (removed infinite 60fps sweepGradient rotation)
+                        val profileRingAngle = 0f
+                        val profileRingAlpha = 0.9f
                         Box(
                           modifier = Modifier.size(34.dp),
                           contentAlignment = Alignment.Center,

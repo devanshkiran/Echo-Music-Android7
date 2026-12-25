@@ -123,15 +123,15 @@ object AppModule {
         echo.music.iad1tya.db.MIGRATION_45_46,
       )
       .setJournalMode(androidx.room.RoomDatabase.JournalMode.WRITE_AHEAD_LOGGING)
-      .setTransactionExecutor(java.util.concurrent.Executors.newFixedThreadPool(4))
-      .setQueryExecutor(java.util.concurrent.Executors.newFixedThreadPool(4))
+      .setTransactionExecutor(java.util.concurrent.Executors.newFixedThreadPool(2))
+      .setQueryExecutor(java.util.concurrent.Executors.newFixedThreadPool(2))
       .addCallback(
         object : androidx.room.RoomDatabase.Callback() {
           override fun onOpen(db: androidx.sqlite.db.SupportSQLiteDatabase) {
             super.onOpen(db)
             try {
               db.query("PRAGMA busy_timeout = 60000").close()
-              db.query("PRAGMA cache_size = -16000").close()
+              db.query("PRAGMA cache_size = -4000").close()
               db.query("PRAGMA wal_autocheckpoint = 1000").close()
               db.query("PRAGMA synchronous = NORMAL").close()
               db.execSQL(
@@ -158,7 +158,7 @@ object AppModule {
     @ApplicationContext context: Context,
     databaseProvider: DatabaseProvider,
   ): SimpleCache {
-    val cacheSize = context.dataStore[MaxSongCacheSizeKey] ?: 1024
+    val cacheSize = context.dataStore[MaxSongCacheSizeKey] ?: 256
     return SimpleCache(
       context.filesDir.resolve("exoplayer"),
       when (cacheSize) {

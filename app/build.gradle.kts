@@ -36,7 +36,7 @@ android {
   ndkVersion = "28.2.13676358"
 
   defaultConfig {
-    applicationId = vivoIslandPackage ?: "echo.music.iad1tya"
+    applicationId = vivoIslandPackage ?: "echo.music.iad1tya.lite"
     minSdk = 24
     targetSdk = 36
     versionCode = 174
@@ -158,7 +158,7 @@ android {
     release {
       isMinifyEnabled = true
       isShrinkResources = true
-      isCrunchPngs = false
+      isCrunchPngs = true
       isDebuggable = false
       signingConfig =
         if (
@@ -269,7 +269,7 @@ dependencies {
   // GMS Location Services for high-accuracy weather AI context
   "gmsImplementation"(libs.play.services.location)
 
-  implementation(libs.haze)
+  // Lite: removed unused haze dependency
   implementation(libs.guava)
   implementation(libs.coroutines.guava)
   implementation(libs.concurrent.futures)
@@ -312,8 +312,7 @@ dependencies {
   implementation(libs.media3.hls)
   implementation(libs.media3.ui)
   implementation(libs.media3.okhttp)
-  implementation(libs.media3.cronet)
-  implementation("com.google.android.gms:play-services-cronet:18.0.1")
+  // Lite: removed unused cronet dependencies (hardcoded disabled)
 
   // Google Cast - only included in GMS flavor (not available in F-Droid/FOSS builds)
   "gmsImplementation"(libs.mediarouter)
@@ -363,7 +362,7 @@ dependencies {
   coreLibraryDesugaring(libs.desugaring)
   implementation(libs.timber)
   implementation(libs.smoothCorner)
-  implementation(libs.lottie.compose)
+  // Lite: removed unused lottie dependency
   implementation("androidx.compose.material:material-icons-extended:1.7.8")
   implementation(libs.work.runtime.ktx)
   implementation(libs.androidx.core.splashscreen)

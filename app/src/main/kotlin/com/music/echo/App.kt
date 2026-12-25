@@ -115,9 +115,8 @@ class App : Application(), SingletonImageLoader.Factory, Configuration.Provider 
     }
 
     AppContextHolder.initialize(this)
-    NewEpisodesWorker.schedule(this)
+    // Lite (1.38 GB RAM): skip eager Chromium WebView (PoTokenGenerator) & WorkManager startup
     echo.music.iad1tya.utils.cipher.CipherDeobfuscator.initialize(this)
-    echo.music.iad1tya.utils.YTPlayerUtils.initialize()
 
     if (BuildConfig.DEBUG) {
       Timber.plant(Timber.DebugTree())
@@ -131,7 +130,7 @@ class App : Application(), SingletonImageLoader.Factory, Configuration.Provider 
               it[MaxImageCacheSizeKey]
             } catch (e: Exception) {
               null
-            }) ?: 512
+            }) ?: 128
           }
           .first()
     }
@@ -148,15 +147,8 @@ class App : Application(), SingletonImageLoader.Factory, Configuration.Provider 
 
     applicationScope.launch {
       initializeSettings()
-
-      launch(Dispatchers.IO) {
-        echo.music.iad1tya.echomusic.ChristmasNotificationWorker.schedule(this@App)
-      }
       echo.music.iad1tya.utils.InnerTubeXResolver.init(this@App)
       observeSettingsChanges()
-      // The first search of a session opened the connection and loaded its parsers while the user
-      // was already typing.
-      launch(Dispatchers.IO) { YouTube.searchSuggestions("a") }
     }
   }
 
@@ -379,20 +371,20 @@ class App : Application(), SingletonImageLoader.Factory, Configuration.Provider 
                 it[MaxImageCacheSizeKey]
               } catch (e: Exception) {
                 null
-              }) ?: 512
+              }) ?: 128
             }
             .first()
         }
     return ImageLoader.Builder(this)
       .apply {
-        crossfade(true)
+        crossfade(false)
         allowHardware(Build.VERSION.SDK_INT >= Build.VERSION_CODES.P)
         components {
           add(YouTubeThumbnailFallbackInterceptor())
           add(LocalAlbumArtFetcher.Factory())
         }
 
-        memoryCache { MemoryCache.Builder().maxSizePercent(context, 0.25).build() }
+        memoryCache { MemoryCache.Builder().maxSizePercent(context, 0.10).build() }
         if (cacheSize == 0) {
           diskCachePolicy(CachePolicy.DISABLED)
         } else {
