@@ -22,8 +22,8 @@ plugins {
 // com.spotify.music, tested on OriginOS 7 / India) to install Echo under that package.
 val vivoIslandPackage = project.findProperty("vivoIslandPackage")?.toString()?.takeIf { it.isNotBlank() }
 
-// google-services.json only matches the default package, so skip Firebase for vivo builds.
-val hasGoogleServicesConfig = file("google-services.json").exists() && vivoIslandPackage == null
+// Lite build uses package echo.music.iad1tya.lite (FOSS, no Firebase/Crashlytics needed)
+val hasGoogleServicesConfig = false
 
 if (hasGoogleServicesConfig) {
   apply(plugin = "com.google.gms.google-services")
@@ -158,7 +158,7 @@ android {
     release {
       isMinifyEnabled = true
       isShrinkResources = true
-      isCrunchPngs = true
+      isCrunchPngs = false
       isDebuggable = false
       signingConfig =
         if (
