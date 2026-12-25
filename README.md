@@ -1,17 +1,44 @@
-<div align="center">
-  <img src="assets/banner.png" alt="Echo Music Logo"/>
+<p align="center">
+  <img src="assets/banner.png" alt="Echo Music" width="100%">
+</p>
 
-  <p><b>A modern Android music app with ad-free streaming, synced lyrics, offline playback, and an intuitive user experience.</b></p>
-</div>
+<p align="center">
+  <b>A modern Android music app with ad-free streaming, synced lyrics, offline playback, and an intuitive user experience.</b>
+</p>
+
+<p align="center">
+  <a href="https://echomusic.fun">Website</a> ·
+  <a href="https://github.com/EchoMusicApp/Echo-Music/releases/latest">Download</a> ·
+  <a href="https://github.com/EchoMusicApp/Desktop">Desktop</a> ·
+  <a href="https://discord.gg/Xt5hgsJJuA">Discord</a> ·
+  <a href="https://support.iad1tya.cyou">Support</a>
+</p>
+
 
 ---
 
-## Achievements
-<a href="https://trendshift.io/repositories/160234?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-160234" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/160234" alt="EchoMusicApp%2FEcho-Music | Trendshift" width="250" height="55"/></a> <a href="https://trendshift.io/repositories/160234?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-160234" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/160234/daily?language=Kotlin" alt="EchoMusicApp%2FEcho-Music | Trendshift" width="250" height="55"/></a> <a href="https://trendshift.io/repositories/160234?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-160234" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/160234/monthly?language=Kotlin" alt="EchoMusicApp%2FEcho-Music | Trendshift" width="250" height="55"/></a>
+## Table of Contents
+
+- [Overview](#overview)
+- [Achievements](#achievements)
+- [Screenshots](#screenshots)
+- [Features](#features)
+- [Echo Connect](#echo-connect-cross-device-sync--handoff)
+- [320 kbps Audio Extension](#320-kbps-audio-extension)
+- [Lossless Audio Extension](#lossless-audio-extension)
+- [Installation & Setup](#installation--setup)
+- [Translations](#translations)
+- [Community](#community)
+- [Support the Project](#support-the-project)
+- [Contributors](#contributors)
+- [Special Thanks](#special-thanks)
+- [Powered by](#powered-by)
+- [Legal Disclaimer & Terms of Use](#legal-disclaimer--terms-of-use)
 
 ---
 
 ## Overview
+
 
 Echo Music delivers a seamless, premium listening experience by leveraging YouTube Music's vast library — without the ads. It adds powerful extras including offline downloads, real-time synchronized lyrics, and environment-aware music recognition.
 
@@ -20,34 +47,14 @@ Echo Music delivers a seamless, premium listening experience by leveraging YouTu
 
 ---
 
-## Community
+## Achievements
 
-**Discord**: [Join the Echo Music Discord server](https://discord.gg/Xt5hgsJJuA)
-
----
-
-## Sponsor
-
-[![Sponsor](https://readme.cash/i/qx6lmx2nwz.svg)](https://readme.cash/c/qx6lmx2nwz)
-
----
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Screenshots](#screenshots)
-- [Features](#features)
-- [Echo Connect (Cross-Device Sync & Handoff)](#echo-connect-cross-device-sync--handoff)
-- [320 kbps Audio Extension](#320-kbps-audio-extension)
-- [Lossless Audio Extension](#lossless-audio-extension)
-- [Installation & Setup](#installation--setup)
-- [Support the Project](#support-the-project)
-- [Contributors](#contributors)
-- [Special Thanks](#special-thanks)
+<a href="https://trendshift.io/repositories/160234?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-160234" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/160234" alt="EchoMusicApp%2FEcho-Music | Trendshift" width="250" height="55"/></a> <a href="https://trendshift.io/repositories/160234?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-160234" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/160234/daily?language=Kotlin" alt="EchoMusicApp%2FEcho-Music | Trendshift" width="250" height="55"/></a> <a href="https://trendshift.io/repositories/160234?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-160234" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/160234/monthly?language=Kotlin" alt="EchoMusicApp%2FEcho-Music | Trendshift" width="250" height="55"/></a>
 
 ---
 
 ## Screenshots
+
 
 <div align="left">
   <table style="margin: 0 auto; border-collapse: collapse;">
@@ -85,6 +92,7 @@ Echo Music delivers a seamless, premium listening experience by leveraging YouTu
 ---
 
 ## Features
+
 
 ### What's New
 
@@ -205,6 +213,7 @@ Echo Music delivers a seamless, premium listening experience by leveraging YouTu
 
 ## Echo Connect (Cross-Device Sync & Handoff)
 
+
 **Echo Connect** links **Echo Music (Android)** with **[Echo Music Desktop](https://github.com/EchoMusicApp/Desktop)** over your local Wi-Fi network — with zero cloud servers.
 
 ### Key Capabilities
@@ -220,6 +229,7 @@ Echo Music delivers a seamless, premium listening experience by leveraging YouTu
 ---
 
 ## 320 kbps Audio Extension
+
 
 Want to experience crystal-clear, high-bitrate **320 kbps** audio in Echo Music?
 
@@ -250,6 +260,7 @@ Visit the official repository to get started:
 ---
 
 ## Lossless Audio Extension
+
 
 Want to experience studio-master **Lossless (FLAC / ALAC)** and **Hi-Res Audio** (up to 24-bit / 192 kHz) directly in Echo Music?
 
@@ -288,6 +299,7 @@ Visit the official repository to get started:
 ---
 
 ## Installation & Setup
+
 
 ### Android Installation
 
@@ -328,9 +340,27 @@ Download the latest pre-compiled APK from the [Releases Page](https://github.com
 
 ---
 
+## Translations
+
+Echo Music is translated by the community on [Hosted Weblate](https://hosted.weblate.org/engage/echo-music/). Anyone can help translate the app into their language — no coding needed. Translations are sent back to this repository as pull requests.
+
+[![Translation status](https://hosted.weblate.org/widget/echo-music/open-graph.png)](https://hosted.weblate.org/engage/echo-music/)
+
+---
+
+## Community
+
+
+**Discord**: [Join the Echo Music Discord server](https://discord.gg/Xt5hgsJJuA)
+
+---
+
 ## Support the Project
 
+
 If Echo Music has been useful to you, consider supporting its development.
+
+[![Sponsor](https://readme.cash/i/qx6lmx2nwz.svg)](https://readme.cash/c/qx6lmx2nwz)
 
 <div align="left">
   <table style="margin: 0 auto; border-collapse: collapse; border: none;">
@@ -366,22 +396,23 @@ If Echo Music has been useful to you, consider supporting its development.
 
 ## Contributors
 
+
 Without the support of this incredible open-source community, none of this would be possible. Thank you to everyone who has contributed to Echo Music!
 
 <!-- readme: contributors -start -->
 <table>
-<tr><td align="center"><a href="https://github.com/iad1tya"><img src="https://avatars.githubusercontent.com/u/147871321?v=4" alt="iad1tya" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/gerry02"><img src="https://avatars.githubusercontent.com/u/33490327?v=4" alt="gerry02" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/kqtff"><img src="https://avatars.githubusercontent.com/u/261845251?v=4" alt="kqtff" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/pranav6004"><img src="https://avatars.githubusercontent.com/u/156088278?v=4" alt="pranav6004" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/mdakashhossain1"><img src="https://avatars.githubusercontent.com/u/85729564?v=4" alt="mdakashhossain1" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Mickael81"><img src="https://avatars.githubusercontent.com/u/184148670?v=4" alt="Mickael81" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Roshan-aa11"><img src="https://avatars.githubusercontent.com/u/192568043?v=4" alt="Roshan-aa11" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/InlitX"><img src="https://avatars.githubusercontent.com/u/193412982?v=4" alt="InlitX" width="60" height="60" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/paarthjawalkar"><img src="https://avatars.githubusercontent.com/u/334091017?v=4" alt="paarthjawalkar" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/PurveshShinde"><img src="https://avatars.githubusercontent.com/u/134372658?v=4" alt="PurveshShinde" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/ErrorxCode"><img src="https://avatars.githubusercontent.com/u/65817230?v=4" alt="ErrorxCode" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Sabari-Vasan-SM"><img src="https://avatars.githubusercontent.com/u/144119741?v=4" alt="Sabari-Vasan-SM" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/sivaprasanth2221"><img src="https://avatars.githubusercontent.com/u/144767115?v=4" alt="sivaprasanth2221" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/VardhmanSurana"><img src="https://avatars.githubusercontent.com/u/100058534?v=4" alt="VardhmanSurana" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Rajendra0309"><img src="https://avatars.githubusercontent.com/u/103703747?v=4" alt="Rajendra0309" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/pranjal292"><img src="https://avatars.githubusercontent.com/u/239798142?v=4" alt="pranjal292" width="60" height="60" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/iad1tya"><img src="https://avatars.githubusercontent.com/u/147871321?v=4" alt="iad1tya" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/gerry02"><img src="https://avatars.githubusercontent.com/u/33490327?v=4" alt="gerry02" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/kqtff"><img src="https://avatars.githubusercontent.com/u/261845251?v=4" alt="kqtff" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/pranav6004"><img src="https://avatars.githubusercontent.com/u/156088278?v=4" alt="pranav6004" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/mdakashhossain1"><img src="https://avatars.githubusercontent.com/u/85729564?v=4" alt="mdakashhossain1" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Mickael81"><img src="https://avatars.githubusercontent.com/u/184148670?v=4" alt="Mickael81" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Roshan-aa11"><img src="https://avatars.githubusercontent.com/u/192568043?v=4" alt="Roshan-aa11" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Sabari-Vasan-SM"><img src="https://avatars.githubusercontent.com/u/144119741?v=4" alt="Sabari-Vasan-SM" width="60" height="60" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/InlitX"><img src="https://avatars.githubusercontent.com/u/193412982?v=4" alt="InlitX" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/paarthjawalkar"><img src="https://avatars.githubusercontent.com/u/334091017?v=4" alt="paarthjawalkar" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/PurveshShinde"><img src="https://avatars.githubusercontent.com/u/134372658?v=4" alt="PurveshShinde" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/ErrorxCode"><img src="https://avatars.githubusercontent.com/u/65817230?v=4" alt="ErrorxCode" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/sivaprasanth2221"><img src="https://avatars.githubusercontent.com/u/144767115?v=4" alt="sivaprasanth2221" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/VardhmanSurana"><img src="https://avatars.githubusercontent.com/u/100058534?v=4" alt="VardhmanSurana" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Rajendra0309"><img src="https://avatars.githubusercontent.com/u/103703747?v=4" alt="Rajendra0309" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/pranjal292"><img src="https://avatars.githubusercontent.com/u/239798142?v=4" alt="pranjal292" width="60" height="60" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/bivekk51"><img src="https://avatars.githubusercontent.com/u/115235822?v=4" alt="bivekk51" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/soumya-99"><img src="https://avatars.githubusercontent.com/u/59480692?v=4" alt="soumya-99" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/kaunkrishna"><img src="https://avatars.githubusercontent.com/u/270065466?v=4" alt="kaunkrishna" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Berserkr2k"><img src="https://avatars.githubusercontent.com/u/127702589?v=4" alt="Berserkr2k" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/TanvirSdq"><img src="https://avatars.githubusercontent.com/u/112406045?v=4" alt="TanvirSdq" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/fahmid1603"><img src="https://avatars.githubusercontent.com/u/42404846?v=4" alt="fahmid1603" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/atomCall"><img src="https://avatars.githubusercontent.com/u/342268731?v=4" alt="atomCall" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/nmnhut0208"><img src="https://avatars.githubusercontent.com/u/44889037?v=4" alt="nmnhut0208" width="60" height="60" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/himangshurajg-bit"><img src="https://avatars.githubusercontent.com/u/251873442?v=4" alt="himangshurajg-bit" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Thibaultjaigu"><img src="https://avatars.githubusercontent.com/u/84420566?v=4" alt="Thibaultjaigu" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Lookoff-AIMLAPI"><img src="https://avatars.githubusercontent.com/u/227839683?v=4" alt="Lookoff-AIMLAPI" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/sriharinishri"><img src="https://avatars.githubusercontent.com/u/113239165?v=4" alt="sriharinishri" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/pranavxdevops"><img src="https://avatars.githubusercontent.com/u/110167539?v=4" alt="pranavxdevops" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/mvanhorn"><img src="https://avatars.githubusercontent.com/u/455140?v=4" alt="mvanhorn" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/marimuthusanthosh"><img src="https://avatars.githubusercontent.com/u/108514105?v=4" alt="marimuthusanthosh" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/guilhermenovais"><img src="https://avatars.githubusercontent.com/u/61892041?v=4" alt="guilhermenovais" width="60" height="60" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/Felixkw12"><img src="https://avatars.githubusercontent.com/u/151852644?v=4" alt="Felixkw12" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/DennyHo0917"><img src="https://avatars.githubusercontent.com/u/149746199?v=4" alt="DennyHo0917" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/onlyarnav"><img src="https://avatars.githubusercontent.com/u/180920771?v=4" alt="onlyarnav" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/andrewvalletta"><img src="https://avatars.githubusercontent.com/u/137303110?v=4" alt="andrewvalletta" width="60" height="60" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/himangshurajg-bit"><img src="https://avatars.githubusercontent.com/u/251873442?v=4" alt="himangshurajg-bit" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Thibaultjaigu"><img src="https://avatars.githubusercontent.com/u/84420566?v=4" alt="Thibaultjaigu" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/aktastarik"><img src="https://avatars.githubusercontent.com/u/206106837?v=4" alt="aktastarik" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Lookoff-AIMLAPI"><img src="https://avatars.githubusercontent.com/u/227839683?v=4" alt="Lookoff-AIMLAPI" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/sriharinishri"><img src="https://avatars.githubusercontent.com/u/113239165?v=4" alt="sriharinishri" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/pranavxdevops"><img src="https://avatars.githubusercontent.com/u/110167539?v=4" alt="pranavxdevops" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/mvanhorn"><img src="https://avatars.githubusercontent.com/u/455140?v=4" alt="mvanhorn" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/marimuthusanthosh"><img src="https://avatars.githubusercontent.com/u/108514105?v=4" alt="marimuthusanthosh" width="60" height="60" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/guilhermenovais"><img src="https://avatars.githubusercontent.com/u/61892041?v=4" alt="guilhermenovais" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/Felixkw12"><img src="https://avatars.githubusercontent.com/u/151852644?v=4" alt="Felixkw12" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/DennyHo0917"><img src="https://avatars.githubusercontent.com/u/149746199?v=4" alt="DennyHo0917" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/onlyarnav"><img src="https://avatars.githubusercontent.com/u/180920771?v=4" alt="onlyarnav" width="60" height="60" /></a></td><td align="center"><a href="https://github.com/andrewvalletta"><img src="https://avatars.githubusercontent.com/u/137303110?v=4" alt="andrewvalletta" width="60" height="60" /></a></td></tr>
 </table>
 <!-- readme: contributors -end -->
-
 
 ---
 
 ## Special Thanks
+
 
 Echo Music stands on the shoulders of several excellent open-source projects. Sincere thanks to:
 
@@ -403,7 +434,17 @@ Echo Music stands on the shoulders of several excellent open-source projects. Si
 
 ---
 
+## Powered by
+
+
+[![Greptile: The War on Bugs](https://www.greptile.com/badge.svg)](https://www.greptile.com/?utm_source=oss_badge&utm_medium=readme&utm_campaign=greptile_for_open_source)
+
+Translations are managed with [Weblate](https://hosted.weblate.org/engage/echo-music/).
+
+---
+
 ## Legal Disclaimer & Terms of Use
+
 
 ### 1. 100% Free, Open-Source & Strictly Non-Commercial
 
